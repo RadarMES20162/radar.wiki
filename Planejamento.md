@@ -1,9 +1,9 @@
 Sprint 1
 ========
 
--	\#193: Periodicidade mensal: Eduardo e Ruan
--	\#272: Encontrar parlamentar no gráfico PCA: Akyoshi e Laura
-- \#358: Criação Importador Chefe do Executivo\*: Attany e João
+- \#193: Periodicidade mensal: Eduardo e Ruan
+- \#272: Encontrar parlamentar no gráfico PCA: Akyoshi e Laura
+- \#358: Criação Importador Chefe do Executivo: Attany e João
 
 Backlog
 =======
