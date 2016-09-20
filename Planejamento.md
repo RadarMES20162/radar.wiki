@@ -1,10 +1,10 @@
 Sprint 3
 ========
-- \#374: Remover parlamentares repetidos da plenária: João e Akyoshi
-- [ ] (Criar issue) Configurar e Documentar Flake8: Attany e Ruan
-- [ ] (Criar issue) Adicionar Badges do Codeclimate, Teste e Cobertura e adicionar link no README para install: Attany e Ruan
-- [ ] (Criar issue) Criar Model para o chefe do executivo: Eduardo e Laura
-- [ ] (Criar issue) Seguir recomendações do PR da issue #358: Eduardo e Laura
+- [ ] \#374: Remover parlamentares repetidos da plenária: João e Akyoshi
+- [ ] \(Criar issue) Configurar e Documentar Flake8: Attany e Ruan
+- [ ] \(Criar issue) Adicionar Badges do Codeclimate, Teste e Cobertura e adicionar link no README para install: Attany e Ruan
+- [ ] \(Criar issue) Criar Model para o chefe do executivo: Eduardo e Laura
+- [ ] \(Criar issue) Seguir recomendações do PR da issue #358: Eduardo e Laura
 
 Sprint 2
 =========
