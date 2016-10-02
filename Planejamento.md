@@ -1,3 +1,11 @@
+|                    | Legenda                                   |
+|--------------------|-------------------------------------------|
+| :no_entry_sign:    | Issue abandonada pela equipe              |
+| :arrow_up:         | Issue realocada para a próxima Sprint     |
+| :speech_balloon:   | Issue em discussão                        |
+| :ok:               | Pull Request criado e esperando aprovação |
+| :white_check_mark: | Pull Request aceito                       |
+
 Sprint 3
 ========
 - :no_entry_sign: [#374](/radar-parlamentar/radar/issues/374): Remover parlamentares repetidos da plenária: João e Akyoshi
