@@ -8,8 +8,8 @@
 
 Sprint 3
 ========
-- :speech_balloon: [#378](/radar-parlamentar/radar/issues/378): Remover parlamentares repetidos da plenária: João e Akyoshi
-- :no_entry_sign: [#374](/radar-parlamentar/radar/issues/374): Remover parlamentares repetidos da plenária: João e Akyoshi
+- :speech_balloon: [#378](/radar-parlamentar/radar/issues/378): Remover parlamentares repetidos da plenária: João e Akiyoshi
+- :no_entry_sign: [#374](/radar-parlamentar/radar/issues/374): Remover parlamentares repetidos da plenária: João e Akiyoshi
 - :white_check_mark: [#4](/RadarMES20162/radar/issues/4): Configurar e Documentar Flake8: Attany e Ruan - [PR #400](/radar-parlamentar/radar/pull/400)
 - :white_check_mark:  [#396](/radar-parlamentar/radar/issues/396): Adicionar Badges do Codeclimate, Teste e Cobertura e adicionar link no README para install: Attany e Ruan - [PR 397](/radar-parlamentar/radar/pull/397)
 - :speech_balloon: [#3](/RadarMES20162/radar/issues/3): Criar campo nome_politico na model de ChefeExecutivo: Eduardo e Laura
@@ -21,13 +21,13 @@ Sprint 2
 - :white_check_mark:  [#358](/radar-parlamentar/radar/issues/358): Criação Importador Chefe do Executivo: João e Laura - [PR #392](/radar-parlamentar/radar/pull/392)
 - :white_check_mark: [#2](/RadarMES20162/radar/issues/2): Análisar CodeClimate e criar Issues a partir de problemas encontrados: Attany e Eduardo
 - :white_check_mark: [#7](/RadarMES20162/radar/issues/7): Refatorar arquivo analise.py: Attany e Eduardo - [PR #395](/radar-parlamentar/radar/pull/395)
-- :white_check_mark: [#367](/radar-parlamentar/radar/issue/367): Página de dados quebra em desenvolvimento: Ruan e Akyoshi - [PR #393](/radar-parlamentar/radar/pull/393)
+- :white_check_mark: [#367](/radar-parlamentar/radar/issue/367): Página de dados quebra em desenvolvimento: Ruan e Akiyoshi - [PR #393](/radar-parlamentar/radar/pull/393)
 
 Sprint 1
 ========
 
 - :arrow_up: [#358](/radar-parlamentar/radar/issue/358): Criação Importador Chefe do Executivo: Attany e João
-- :ok: [#272](/radar-parlamentar/radar/issue/272): Encontrar parlamentar no gráfico PCA: Akyoshi e Laura - [PR #387](/radar-parlamentar/radar/pull/387)
+- :ok: [#272](/radar-parlamentar/radar/issue/272): Encontrar parlamentar no gráfico PCA: Akiyoshi e Laura - [PR #387](/radar-parlamentar/radar/pull/387)
 - :no_entry_sign: [#193](/radar-parlamentar/radar/issue/193): Periodicidade mensal: Eduardo e Ruan
 
 Backlog
