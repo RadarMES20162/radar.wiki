@@ -1,5 +1,6 @@
 |                    | Legenda                                   |
 |--------------------|-------------------------------------------|
+| :pencil:           |Issue em andamento                         |
 | :no_entry_sign:    | Issue abandonada pela equipe              |
 | :arrow_up:         | Issue realocada para a próxima Sprint     |
 | :speech_balloon:   | Issue em discussão                        |
