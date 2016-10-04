@@ -6,6 +6,10 @@
 | :ok:               | Pull Request criado e esperando aprovação |
 | :white_check_mark: | Pull Request aceito                       |
 
+Sprint 4
+========
+-
+
 Sprint 3
 ========
 - :speech_balloon: [#378](/radar-parlamentar/radar/issues/378): Botões de filtros da plenária devem manter o estado: João e Akiyoshi
