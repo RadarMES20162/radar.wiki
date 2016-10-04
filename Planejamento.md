@@ -8,7 +8,7 @@
 
 Sprint 3
 ========
-- :speech_balloon: [#378](/radar-parlamentar/radar/issues/378): Remover parlamentares repetidos da plenária: João e Akiyoshi
+- :speech_balloon: [#378](/radar-parlamentar/radar/issues/378): Botões de filtros da plenária devem manter o estado: João e Akiyoshi
 - :no_entry_sign: [#374](/radar-parlamentar/radar/issues/374): Remover parlamentares repetidos da plenária: João e Akiyoshi
 - :white_check_mark: [#4](/RadarMES20162/radar/issues/4): Configurar e Documentar Flake8: Attany e Ruan - [PR #400](/radar-parlamentar/radar/pull/400)
 - :white_check_mark:  [#396](/radar-parlamentar/radar/issues/396): Adicionar Badges do Codeclimate, Teste e Cobertura e adicionar link no README para install: Attany e Ruan - [PR 397](/radar-parlamentar/radar/pull/397)
