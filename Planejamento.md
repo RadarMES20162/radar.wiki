@@ -6,9 +6,9 @@
 | :ok:               | Pull Request criado e esperando aprovação |
 | :white_check_mark: | Pull Request aceito                       |
 
-Sprint 4
+Sprint 4 - Individual
 ========
--
+- [#402](/radar-parlamentar/radar/issues/402):Correções na documentação de instalação: Attany 
 
 Sprint 3
 ========
