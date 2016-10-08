@@ -10,6 +10,8 @@
 Sprint 4 - Individual
 ========
 - :pencil: [#402](/radar-parlamentar/radar/issues/402): Correções na documentação de instalação: Attany 
+- :pencil: [#375](/radar-parlamentar/radar/issues/375): Tool tip sobre parlamentares da plenária: Attany (à princípio)
+
 
 Sprint 3
 ========
