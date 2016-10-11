@@ -12,7 +12,7 @@ Sprint 4 - Individual
 - :pencil: [#402](/radar-parlamentar/radar/issues/402): Correções na documentação de instalação: Attany 
 - :pencil: [#375](/radar-parlamentar/radar/issues/375): Tool tip sobre parlamentares da plenária: Attany (à princípio)
 - :pencil: [#378](/radar-parlamentar/radar/issues/378): Botões de filtros da plenária devem manter o estado: Laura
-- :pencil: [#303](/radar-parlamentar/radar/issue/303): Ficha técnica
+- :pencil: [#303](/radar-parlamentar/radar/issue/303): Ficha técnica: Eduardo
 
 Sprint 3
 ========
