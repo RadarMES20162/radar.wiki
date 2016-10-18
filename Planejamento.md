@@ -10,7 +10,7 @@
 
 Sprint 4 - Individual
 ========
-- :white_check_mark: [#402](/radar-parlamentar/radar/issues/402): Correções na documentação de instalação: Attany 
+- :ballot_box_with_check: [#402](/radar-parlamentar/radar/issues/402): Correções na documentação de instalação: Attany 
 - :ok: [#375](/radar-parlamentar/radar/issues/375): Tool tip sobre parlamentares da plenária: Attany
 - :ok: [#378](/radar-parlamentar/radar/issues/378): Botões de filtros da plenária devem manter o estado: Laura
 - :pencil: [#303](/radar-parlamentar/radar/issue/303): Ficha técnica: Eduardo
