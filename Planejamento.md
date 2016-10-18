@@ -1,11 +1,11 @@
 |                    | Legenda                                   |
 |--------------------|-------------------------------------------|
 | :pencil:           | Issue em andamento                        |
-| :ballot_box_with_check:|Issue finalizada (aguardando revisão da equipe)|
+| :ok:               |Issue finalizada (aguardando revisão da equipe)|
 | :no_entry_sign:    | Issue abandonada pela equipe              |
 | :arrow_up:         | Issue realocada para a próxima Sprint     |
 | :speech_balloon:   | Issue em discussão                        |
-| :ok:               | Pull Request criado e esperando aprovação |
+| :ballot_box_with_check:               | Pull Request criado e esperando aprovação |
 | :white_check_mark: | Pull Request aceito                       |
 
 Sprint 4 - Individual
