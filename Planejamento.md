@@ -10,9 +10,9 @@
 
 Sprint 4 - Individual
 ========
-- :ok: [#402](/radar-parlamentar/radar/issues/402): Correções na documentação de instalação: Attany 
-- :ballot_box_with_check: [#375](/radar-parlamentar/radar/issues/375): Tool tip sobre parlamentares da plenária: Attany (à princípio)
-- :pencil: [#378](/radar-parlamentar/radar/issues/378): Botões de filtros da plenária devem manter o estado: Laura
+- :white_check_mark: [#402](/radar-parlamentar/radar/issues/402): Correções na documentação de instalação: Attany 
+- :ok: [#375](/radar-parlamentar/radar/issues/375): Tool tip sobre parlamentares da plenária: Attany (à princípio)
+- :ok: [#378](/radar-parlamentar/radar/issues/378): Botões de filtros da plenária devem manter o estado: Laura
 - :pencil: [#303](/radar-parlamentar/radar/issue/303): Ficha técnica: Eduardo
 
 Sprint 3
@@ -36,7 +36,7 @@ Sprint 1
 ========
 
 - :arrow_up: [#358](/radar-parlamentar/radar/issue/358): Criação Importador Chefe do Executivo: Attany e João
-- :ok: [#272](/radar-parlamentar/radar/issue/272): Encontrar parlamentar no gráfico PCA: Akiyoshi e Laura - [PR #387](/radar-parlamentar/radar/pull/387)
+- :ballot_box_with_check: [#272](/radar-parlamentar/radar/issue/272): Encontrar parlamentar no gráfico PCA: Akiyoshi e Laura - [PR #387](/radar-parlamentar/radar/pull/387)
 - :no_entry_sign: [#193](/radar-parlamentar/radar/issue/193): Periodicidade mensal: Eduardo e Ruan
 
 Backlog
