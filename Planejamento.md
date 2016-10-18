@@ -16,6 +16,7 @@ Sprint 4 - Individual
 - :pencil: [#303](/radar-parlamentar/radar/issue/303): Ficha técnica: Eduardo
 - :pencil: [#381](/radar-parlamentar/radar/issues/381): Considerar outros tipos de votos na "Plenária": Ruan
 - :ok: [#386](//radar-parlamentar/radar/issues/386): Teste automatizado para plenaria/ordenacao : Rafael Akiyoshi
+- :pencil: [#334](/radar-parlamentar/radar/issues/334): Internacionalização da front-end: João Guilherme
 
 Sprint 3
 ========
