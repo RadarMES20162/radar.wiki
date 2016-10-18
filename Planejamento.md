@@ -17,7 +17,7 @@ Sprint 4 - Individual
 - :pencil: [#381](/radar-parlamentar/radar/issues/381): Considerar outros tipos de votos na "Plenária": Ruan
 - :ok: [#386](//radar-parlamentar/radar/issues/386): Teste automatizado para plenaria/ordenacao : Rafael Akiyoshi
 - :pencil: [#334](/radar-parlamentar/radar/issues/334): Internacionalização da front-end: João Guilherme
-- :pencil: [#406](/radar-parlamentar/radar/issues/406): Refatorar plenaria.js
+- :pencil: [#406](/radar-parlamentar/radar/issues/406): Refatorar plenaria.js: Attany e Laura
 
 Sprint 3
 ========
