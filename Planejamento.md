@@ -8,6 +8,10 @@
 | :ballot_box_with_check:| Pull Request criado e esperando aprovação     |
 | :white_check_mark:     | Pull Request aceito                           |
 
+Sprint 5 - Qualidade de Código
+========
+- :pencil: [#409](/radar-parlamentar/radar/issues/409): Refatoração do arquivo cmsp.py: Attany e Rafael
+
 Sprint 4 - Individual
 ========
 - :ballot_box_with_check: [#402](/radar-parlamentar/radar/issues/402): Correções na documentação de instalação: Attany 
