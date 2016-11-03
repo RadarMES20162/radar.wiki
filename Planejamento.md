@@ -11,8 +11,8 @@
 Sprint 5 - Qualidade de Código
 ========
 - :pencil: [#409](/radar-parlamentar/radar/issues/409): Refatoração do arquivo cmsp.py: Attany e Rafael
-- :pencil: [#411](/radar-parlamentar/radar/issues/409): Refatoração do arquivo sen.py: Ruan e Laura
-- :pencil: [#410](/radar-parlamentar/radar/issues/409): Refatoração do arquivo genero.py: João Guilherme
+- :pencil: [#411](/radar-parlamentar/radar/issues/411): Refatoração do arquivo sen.py: Ruan e Laura
+- :pencil: [#410](/radar-parlamentar/radar/issues/410): Refatoração do arquivo genero.py: João Guilherme
 
 Sprint 4 - Individual
 ========
