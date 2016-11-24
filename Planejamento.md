@@ -7,6 +7,7 @@
 | :speech_balloon:       | Issue em discussão                            |
 | :ballot_box_with_check:| Pull Request criado e esperando aprovação     |
 | :white_check_mark:     | Pull Request aceito                           |
+| :x:                    | Pull request negado                           |
 
 Sprint 5 - Qualidade de Código
 ========
@@ -46,7 +47,7 @@ Sprint 1
 ========
 
 - :arrow_up: [#358](/radar-parlamentar/radar/issue/358): Criação Importador Chefe do Executivo: Attany e João
-- :ballot_box_with_check: [#272](/radar-parlamentar/radar/issue/272): Encontrar parlamentar no gráfico PCA: Akiyoshi e Laura - [PR #387](/radar-parlamentar/radar/pull/387)
+- :x: [#272](/radar-parlamentar/radar/issue/272): Encontrar parlamentar no gráfico PCA: Akiyoshi e Laura - [PR #387](/radar-parlamentar/radar/pull/387)
 - :no_entry_sign: [#193](/radar-parlamentar/radar/issue/193): Periodicidade mensal: Eduardo e Ruan
 
 Backlog
