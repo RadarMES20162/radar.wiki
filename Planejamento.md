@@ -11,7 +11,7 @@
 
 Sprint 5 - Qualidade de Código
 ========
-- :ballot_box_with_check: [#409](/radar-parlamentar/radar/issues/409): Refatoração do arquivo cmsp.py: Attany e Rafael
+-  :white_check_mark: [#409](/radar-parlamentar/radar/issues/409): Refatoração do arquivo cmsp.py: Attany e Rafael
 - :ballot_box_with_check: [#411](/radar-parlamentar/radar/issues/411): Refatoração do arquivo sen.py: Ruan e Laura
 - :white_check_mark: [#410](/radar-parlamentar/radar/issues/410): Refatoração do arquivo genero.py: João Guilherme
 
